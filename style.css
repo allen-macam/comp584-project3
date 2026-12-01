@@ -93,7 +93,7 @@ article h3 {
 /* Tablet screen sizes */
 @media only screen and (min-width: 480px) {
   .row {
-    /* repeat() creates six equal tracks; 12 could not cleanly fit some earlier layouts. */
+    /* repeat() creates six equal tracks; 12 couldn't cleanly fit some earlier layouts. */
     grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 
